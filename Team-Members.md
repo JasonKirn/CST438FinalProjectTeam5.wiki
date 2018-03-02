@@ -1,7 +1,7 @@
 * Jason Kirn, System Engineer
      * Email: JKirn@csumb.edu
      * Github: https://github.com/ 
-     * Slack: Jason Kirn
+     * Slack: @Jason Kirn
 
 * Jared Long, Product Owner
      * Email: jarlong@csumb.edu
