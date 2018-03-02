@@ -5,7 +5,7 @@
 * Login is encrypted to keep privacy
 
 ### 2. As a user, I should be to use the direct message page to message other user accounts, this allows me to communicate with other users.
-			-
+* PLACEHOLDER
 ### 3. As a user, I should be able to add other users as friends, this will allow me to show interest in certain other users.
 * There should be a friend button on user profiles
 * Once the button is pressed, it should send a friend request to the user
