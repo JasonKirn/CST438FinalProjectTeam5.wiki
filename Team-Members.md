@@ -4,11 +4,11 @@
      * Slack: Jason Kirn
 
 * Jared Long, Product Owner
-     Email: jarlong@csumb.edu
-     Github: https://github.com/long3686
-     Slack: @jarlong
+     * Email: jarlong@csumb.edu
+     * Github: https://github.com/long3686
+     * Slack: @jarlong
 
 * Alex Alkire, Test Manager
-     Email: aalkire@csumb.edu
-     Github: https://github.com/AlexAlkireCSUMB
-     Slack: @Alex Alkire
+     * Email: aalkire@csumb.edu
+     * Github: https://github.com/AlexAlkireCSUMB
+     * Slack: @Alex Alkire
