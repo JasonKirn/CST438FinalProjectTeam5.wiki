@@ -1,4 +1,4 @@
-Welcome to the CST438FinalProjectTeam5 wiki!
+Welcome to the Team Me Up Scotty wiki!
 
 ### Deliverables 
 We aim to have a web based application with the purpose of bringing people together through common interests for social engagement with the addition of being able to find groups for events or activities in the same vein(e.g. comic shops pull day, Magic tournaments, starting a tabletop rpg campaign or game night), even just going to grab a bite to eat, or going to see a movie.
