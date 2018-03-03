@@ -53,7 +53,7 @@
 * After entering new status, hit confirm status update to update status
 * Friend users should be notified of status update
 
-### 9. As a user, I should be able to add my location to my profile, other users can see this but it will be default off
+### 9. As a user, I should be able to add my location to my profile, other users can see this but it will be turned off by default
 * Default will have it off
 * Can press button on user page to set location
 * Uses google maps to get location and set location
